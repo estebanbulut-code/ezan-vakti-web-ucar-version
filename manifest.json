@@ -1,0 +1,32 @@
+{
+  "name": "Ezan Vakti Ucar Version",
+  "short_name": "Ezan Vakti Ucar",
+  "description": "Namaz vakitleri, kıble pusulası, zikirmatik ve 30 günlük imsakiye.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#031b17",
+  "theme_color": "#064e3b",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
